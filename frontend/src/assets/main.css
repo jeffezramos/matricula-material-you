@@ -1,0 +1,20 @@
+:root {
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  color: #202124;
+  background: linear-gradient(180deg, #f8fafd 0%, #eef3fd 100%);
+}
